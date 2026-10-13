@@ -27,3 +27,7 @@ Requirements: Minecraft 26.2 and the EnchantVenture modpack (or any subset of it
 - [Building from source](Building-From-Source)
 
 Source: [codex-skd/enchantventure-pack](https://github.com/codex-skd/enchantventure-pack) · Bugs and suggestions (missing or wrong translations): [issue tracker](https://github.com/codex-skd/enchantventure-pack/issues)
+
+---
+
+EnchantVenture Pack is a translation resource pack by Stalking Dragons for the EnchantVenture modpack. It is not affiliated with the authors of the translated mods.
